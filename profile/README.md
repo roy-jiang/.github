@@ -1,6 +1,12 @@
 ## Hi, I'm Roy 👋
 
-This org is where I ([Zhenxiang "Roy" Jiang](https://github.com/RoyMikeJiang)) keep the small tools I build for my own workflow: macOS productivity, AI-assisted coding setups, and single-page web apps. They're all public, so feel free to use, fork, or improve them.
+This org is where I ([Zhenxiang "Roy" Jiang](https://github.com/RoyMikeJiang)) keep the small public tools I build for my own workflow: macOS productivity, AI-assisted coding setups, local AI inference utilities, and single-page web apps. Feel free to use, fork, or improve them.
+
+### Local AI & inference
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [wemm-embedding-omni-metal](https://github.com/roy-jiang/wemm-embedding-omni-metal) | Persistent OpenAI-compatible & omnimodal HTTP server (Apple Silicon Metal) and FFmpeg 8 patch for `Tencent/WeMM-Embedding-Omni` (`0.9B-GGUF`), supporting text, image, audio, and video embeddings ([HF model card & config](https://huggingface.co/royjiang/WeMM-Embedding-Omni-0.9B-GGUF-Metal)). | C++ · llama.cpp · Metal |
 
 ### Desktop & workflow
 
