@@ -27,5 +27,7 @@ This org is where I ([Zhenxiang "Roy" Jiang](https://github.com/RoyMikeJiang)) k
 - 🌐 [royjiang.me](https://royjiang.me)
 - 🐙 [@RoyMikeJiang](https://github.com/RoyMikeJiang)
 - 🐦 [@ZhenxiangJiang](https://x.com/ZhenxiangJiang)
+- 💼 [LinkedIn](https://www.linkedin.com/in/zhenxiang-jiang-6741b9288)
+- ✉️ [zhenxiang.jiang@outlook.com](mailto:zhenxiang.jiang@outlook.com)
 
 Issues and pull requests are welcome on any repo here.
